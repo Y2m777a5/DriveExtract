@@ -9,7 +9,7 @@ Google Drive displays preview pages of view-only documents as rendered `blob:` i
 ## Usage
 
 1. Open the document in Google Drive preview mode.
-2. Scroll through all pages from top to bottom so each page image loads into the view.
+2. Scroll through all pages from top to bottom so each page image loads into the view. Make sure to zoom in the PDF file for better outcome.
 3. Open Developer Tools (`F12` or `Ctrl + Shift + I` / `Cmd + Option + I`).
 4. Go to the **Console** tab.
 5. Copy the contents of `code.js`, paste it into the console, and press **Enter**.
